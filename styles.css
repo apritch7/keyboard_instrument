@@ -1,0 +1,23 @@
+.xl-type {
+  font-size: 100px;
+}
+
+.spin-in {
+  display: inline-block;
+  animation: spin-in 0.45s ease-out;
+}
+
+@keyframes spin-in {
+  from {
+    transform: rotate(-360deg) scale(0.85);
+    opacity: 0.6;
+  }
+  to {
+    transform: rotate(0deg) scale(1);
+    opacity: 1;
+  }
+}
+
+body {
+  background-color: lightsalmon;
+}
